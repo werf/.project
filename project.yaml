@@ -38,7 +38,7 @@ security:
   policy:
     path: "https://github.com/werf/werf/blob/main/SECURITY.md"
   contact:
-    advisory_url: "https://github.com/werf/werf/security/advisories/new"
+    email: "cncf-werf-security@lists.cncf.io"
 
 governance:
   contributing:
